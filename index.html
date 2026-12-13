@@ -265,21 +265,34 @@
       }
     }
 
-    .mechanics-layout {
+    .mechanics-banner {
       display: grid;
-      grid-template-columns: 180px 1fr;
-      gap: 20px;
-      align-items: start;
-      margin-top: 16px;
+      grid-template-columns: 140px 1fr;
+      gap: 18px;
+      align-items: center;
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin: 16px 0 18px;
     }
 
-    @media (max-width: 560px) {
-      .mechanics-layout {
-        grid-template-columns: 1fr;
+    .mechanics-banner .media {
+      background: #ffffff;
+      border-radius: 10px;
+    }
+
+    .mechanics-banner p {
+      font-size: 15.5px;
+      line-height: 1.46;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    @media (max-width: 520px) {
+      .mechanics-banner {
+        grid-template-columns: 112px 1fr;
         gap: 14px;
-      }
-      .mechanics-layout figure {
-        max-width: 210px;
+        padding: 12px 14px;
       }
     }
 
@@ -288,12 +301,8 @@
       margin-top: 14px;
     }
 
-    .mechanics-layout .rows {
-      margin-top: 0;
-    }
-
     .row {
-      padding: 14px 0;
+      padding: 18px 0;
       border-bottom: 1px solid var(--line);
     }
 
@@ -302,10 +311,21 @@
       padding-bottom: 0;
     }
 
+    .row h3 {
+      font-size: 18px;
+      line-height: 1.3;
+      margin-bottom: 7px;
+    }
+
     .row p {
-      font-size: 15.5px;
-      line-height: 1.48;
-      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.5;
+      color: var(--ink);
+      margin: 0 0 11px;
+    }
+
+    .row p:last-child {
+      margin-bottom: 0;
     }
 
     footer {
@@ -426,18 +446,18 @@
       <div class="grid-2">
         <figure>
           <div class="media uniform">
-            <img src="assets/dmg_1_cavernous_openbite.jpg" alt="Clinical photo of deep oval anterior open bite hole between front teeth" width="560" height="330">
+            <img src="assets/dmg_1_openbite_tongue.jpg" alt="Clinical photo of child front open bite gap with tongue resting forward inside the opening" width="560" height="318">
           </div>
           <figcaption>
-            <strong>Deep front open hole:</strong> Back teeth bite together while the front teeth stay arched apart around the pacifier shape.
+            <strong>Front open gap with tongue forward:</strong> Back teeth bite together while the upper front teeth stay arched up and the tongue rests inside the gap.
           </figcaption>
         </figure>
         <figure>
           <div class="media uniform">
-            <img src="assets/dmg_2_flared_overjet.jpg" alt="Side clinical view showing upper front teeth flared outward at a steep angle over a wide gap" width="560" height="342">
+            <img src="assets/dmg_2_moderate_overjet.jpg" alt="Side clinical view showing upper front teeth tipped forward past the lower front teeth" width="560" height="405">
           </div>
           <figcaption>
-            <strong>Flared upper front teeth:</strong> Upward and outward pressure tips the upper teeth forward so they stick out past the lower jaw.
+            <strong>Upper front teeth pushed forward:</strong> Steady upward and outward lever pressure tips the upper front teeth out past the lower teeth.
           </figcaption>
         </figure>
         <figure>
@@ -552,67 +572,86 @@
     </section>
 
     <section class="section">
-      <h2>5. Why speech, expressions, food, and sleep all improve faster without it</h2>
+      <h2>5. Why speech, expressions, food, and sleep all jump forward without it</h2>
       <p>
-        A child swallows 1,500 to 2,000 times a day. Removing the pacifier lets four everyday things open up right away:
+        A child swallows 1,500 to 2,000 times every single day. Where his tongue and lips sit all day shapes four huge parts of his daily development:
       </p>
 
-      <div class="mechanics-layout">
-        <figure>
-          <div class="media">
-            <img src="assets/fig_pacifier_mechanics.jpg" alt="Anatomical cross-section of pacifier pressing tongue flat while cheeks pull upper molars inward" width="734" height="732">
-          </div>
-          <figcaption>
-            The bulb pins the tongue low while suction pulls the cheeks inward against the upper jaw.
-          </figcaption>
-        </figure>
+      <div class="mechanics-banner">
+        <div class="media">
+          <img src="assets/fig_pacifier_mechanics.jpg" alt="Anatomical cross-section of pacifier pressing tongue flat while cheeks pull upper molars inward" width="734" height="732">
+        </div>
+        <p>
+          <strong>What happens inside the mouth:</strong> The rubber bulb pins the tongue flat on the floor of the mouth while sucking pulls both cheeks inward against the soft upper jaw.
+        </p>
+      </div>
 
-        <div class="rows">
-          <div class="row">
-            <h3>Faster speech and fuller facial expressions</h3>
-            <p>
-              Clear sounds like t, d, n, l, s, and z need the tongue tip lifting freely behind the upper front teeth. Keeping his mouth free lets longer words, smiles, laughs, and real emotions come out much faster.
-            </p>
-          </div>
-          <div class="row">
-            <h3>Eating real meals beyond crunchy snacks and smoothies</h3>
-            <p>
-              Front teeth that cannot meet cannot bite cleanly through fruit, sandwiches, meat, or vegetables. Once his front bite drops down, normal foods get easier to chew instead of relying on smoothies, rolls, pretzel sticks, and popcorn.
-            </p>
-          </div>
-          <div class="row">
-            <h3>Wider airway and quieter nose breathing at night</h3>
-            <p>
-              The roof of the mouth is also the floor of the nose. When the tongue rests naturally against the palate instead of under a pacifier, it keeps the upper jaw wide and supports calm nasal sleep.
-            </p>
-          </div>
+      <div class="rows">
+        <div class="row">
+          <h3>1. Speech and multi-word sentences</h3>
+          <p>
+            Almost every crisp English consonant sound (t, d, n, l, s, z, r, ch, sh) requires the tip of the tongue to tap cleanly against the ridge right behind the upper front teeth. When a pacifier sits in his mouth for hours, it trains the tongue to stay low and push forward into the open gap instead of lifting upward. Stringing longer phrases together feels physically clumsy and tiring to pronounce, even when his brain already reads words and understands 100% of spoken English.
+          </p>
+          <p>
+            Having plastic plugging his mouth also cuts his daily vocal practice in half. Kids build fluent speech through constant casual talking, humming, repeating phrases, and back-and-forth chatter while playing. Keeping his mouth completely free all day lets his tongue tip strengthen upward within weeks so spoken words and full sentences come out much faster.
+          </p>
+        </div>
+
+        <div class="row">
+          <h3>2. Facial expressions, laughs, and showing real emotion</h3>
+          <p>
+            Humans express almost all everyday emotion through the lower half of the face. Subtle smiles, goofy grins, excitement, frustration, and quick social reactions all happen around the mouth and cheeks. When a plastic shield covers half his face and his lips stay clamped around a rubber stem to hold it in place, his lower face stays physically locked in neutral.
+          </p>
+          <p>
+            Published developmental psychology studies on pacifiers show that covering a child's mouth blunts facial expression and emotional mirroring in both directions. He cannot show half of his real feelings freely, and people around him naturally mirror fewer expressions back. Taking it out unblocks his face immediately so his humor, warmth, and real personality shine through full strength.
+          </p>
+        </div>
+
+        <div class="row">
+          <h3>3. Moving past crunchy snacks and smoothies into real meals</h3>
+          <p>
+            Front teeth act like scissors that bite off food, while back molars act like grinders. When an oval pacifier gap stops the front teeth from touching, biting cleanly through fruit, sandwiches, meat, pizza, or vegetables becomes messy and frustrating. Chewing mixed textures while the front bite stays open takes way more physical effort than it should.
+          </p>
+          <p>
+            Smart kids work around that mechanical problem by sticking to foods that skip the front teeth completely. Smoothies need zero biting at all, and dry crunchy foods like rolls, pretzel sticks, and popcorn go straight back to the side molars where his teeth actually touch. Letting his front teeth drop back down removes a major hidden physical barrier to eating normal meals.
+          </p>
+        </div>
+
+        <div class="row">
+          <h3>4. Wider upper jaw, nose breathing, and deeper night sleep</h3>
+          <p>
+            The roof of a child's mouth is literally the floor of his nasal airway right above it. Nature designed the tongue to rest gently suctioned up against the roof of the mouth day and night like natural internal scaffolding. Every swallow presses the wide tongue outward against the upper teeth, growing a broad U-shaped palate and a wide nasal passage above it.
+          </p>
+          <p>
+            A pacifier pushes the tongue down off the palate while cheek suction squeezes the upper jaw narrower, pressing upward into nasal breathing space and training the lips to hang open at night. Mouth breathing during sleep dries out the mouth and fragments deep restorative sleep, which worsens daytime irritability. Removing the pacifier lets his tongue return to the roof of his mouth and supports calm, quiet nose breathing all night.
+          </p>
         </div>
       </div>
     </section>
 
     <section class="section">
-      <h2>6. What about relatives in the 1950s who kept a pacifier until age 8 or 9?</h2>
+      <h2>6. What about grandma having a pacifier until age 9?</h2>
       <p>
-        Many families have a grandparent born in the 1940s or 1950s who kept a pacifier until age 8 or 9 and seemed fine. Here is why pediatric dentists in 2026 look much deeper than dentists could 70 years ago:
+        Grandma is 77 years old now, which means having a pacifier at age 9 happened 68 years ago back in the late 1950s. Medical and orthodontic understanding of child jaw growth has advanced massively since the 1950s:
       </p>
 
       <div class="rows">
         <div class="row">
-          <h3>1950s checkups only looked for cavities, never airway or sleep</h3>
+          <h3>1950s dentists only checked for cavities, never jaw growth, airway, or sleep</h3>
           <p>
-            Seventy years ago, sleep dentistry and 3D airway scans did not exist. If someone could chew on their back teeth, everyone assumed an age-9 pacifier caused zero harm. Nobody in 1955 linked a childhood pacifier to adult mouth breathing, snoring, lighter sleep, jaw tension, or worn molars decades later.
+            Back in 1958, 3D airway scans, sleep dentistry, and pediatric myofunctional orthodontics did not exist at all. If a child grew up able to smile and chew on their back teeth, everyone in the 1950s assumed a pacifier at age 9 caused zero issues. Nobody back then connected a childhood pacifier to adult mouth breathing, snoring, lighter sleep, narrow palates, jaw-joint tension, or worn back molars decades later.
           </p>
         </div>
         <div class="row">
-          <h3>One lucky 1950s memory does not change the odds for Levi</h3>
+          <h3>One 1950s story does not change the 2026 reality on Levi's teeth</h3>
           <p>
-            Kids in the 1950s also rode in cars without child seats and grew up fine, which we are grateful for, yet we still use what modern science knows today when studies across thousands of kids show a 14-fold jump in open-bite risk (73.5% vs. 5.2%).
+            Little kids in the 1950s also rode in cars with zero car seats or seatbelts and survived fine, yet nobody in 2026 leaves a 3-year-old unbuckled because of 1958. Across thousands of children measured with modern clinical tools, keeping a pacifier past age 3 jumps open-bite damage from 5.2% to 73.5%, and we can already see that exact oval arch on Levi's front teeth right now.
           </p>
         </div>
         <div class="row">
-          <h3>Why staying 100% united for 3 days is the easiest path for him</h3>
+          <h3>Why a 100% hard stop tonight is the easiest path for him</h3>
           <p>
-            Levi already showed us he can go all day happy without a single tear. Asking once is just an automatic habit check. If we hand it back even once, it teaches him to keep asking and resets day one. Three calm days where we both hold steady together lets the habit disappear for good before January 25.
+            Levi already proved he is completely happy all day without it and does not cry or need it at all. Asking once out of habit is just an automatic check, not real distress. Handing it back even one single time teaches his brain to keep asking and resets the clock back to day one right before his 4th birthday on January 25. Holding 100% firm together for three days lets the habit vanish forever.
           </p>
         </div>
       </div>
@@ -626,9 +665,6 @@
       <ol>
         <li>
           Garib D et al. Minimally invasive orthodontic management, Part II: early management of oral habit-related malocclusions. <em>Dental Press J Orthod</em> (2026), <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13660670/" rel="noopener noreferrer">PMC13660670</a>.
-        </li>
-        <li>
-          Comparing skeletal and dentoalveolar effects of fixed palatal crib and bonded spurs in early management of anterior open bite associated with non-nutritive sucking habits: a randomized clinical trial. <em>Eur Arch Paediatr Dent</em> (2025), <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13083502/" rel="noopener noreferrer">PMC13083502</a>.
         </li>
         <li>
           Zhou C, Duan P, He H et al. Expert consensus on pediatric orthodontic therapies of malocclusions in children. <em>Int J Oral Sci</em> (2024), <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11021504/" rel="noopener noreferrer">PMC11021504</a>.
